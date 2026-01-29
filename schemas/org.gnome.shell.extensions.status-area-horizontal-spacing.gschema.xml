@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="gnome-shell-extensions">
+  <schema path="/org/gnome/shell/extensions/status-area-horizontal-spacing/" id="org.gnome.shell.extensions.status-area-horizontal-spacing">
+    <key type="i" name="hpadding-left">
+      <default>12</default>
+      <summary>Hpadding between icons in left box (pixels)</summary>
+      <description>This hpadding will be applied to the icons in the left section of the top bar. Default is 12 pixels.</description>
+    </key>
+    <key type="i" name="hpadding-center">
+      <default>12</default>
+      <summary>Hpadding between icons in center box (pixels)</summary>
+      <description>This hpadding will be applied to the icons in the center section of the top bar. Default is 12 pixels.</description>
+    </key>
+    <key type="i" name="hpadding-right">
+      <default>6</default>
+      <summary>Hpadding between icons in right box (pixels)</summary>
+      <description>This hpadding will be applied to the icons in the right section (status area) of the top bar. Default is 12 pixels, we recommend at least 6.</description>
+    </key>
+  </schema>
+</schemalist>
