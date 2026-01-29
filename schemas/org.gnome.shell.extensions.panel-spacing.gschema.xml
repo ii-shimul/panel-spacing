@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="gnome-shell-extensions">
-  <schema path="/org/gnome/shell/extensions/status-area-horizontal-spacing/" id="org.gnome.shell.extensions.status-area-horizontal-spacing">
+  <schema path="/org/gnome/shell/extensions/panel-spacing/" id="org.gnome.shell.extensions.panel-spacing">
     <key type="i" name="hpadding-left">
       <default>12</default>
       <summary>Hpadding between icons in left box (pixels)</summary>
